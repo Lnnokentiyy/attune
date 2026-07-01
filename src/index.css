@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: #131218;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
